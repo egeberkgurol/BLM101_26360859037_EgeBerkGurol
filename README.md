@@ -60,7 +60,7 @@ Python kurulu olmalıdır.
 
 Terminale şu komut yazılır:
 
-python bitmaskeleme.py
+python main.py
 
 Sonuç
 
